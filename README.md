@@ -1,19 +1,19 @@
+<p align="center">
+  <img src="img/accelopt-logo.png" alt="AccelOpt logo" height="64" align="middle">
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/pdf/2511.15915"><img src="https://img.shields.io/badge/arXiv-2511.15915-b31b1b.svg" alt="Paper"></a>
+  <a href="https://ppl.stanford.edu/accelopt.html)"><img src="https://img.shields.io/badge/Blog-accelopt.html-blue" alt="Blog Post"></a>
+  <a href="https://huggingface.co/datasets/Genghan/NKIBench"><img src="https://img.shields.io/badge/🤗-NKIBench-yellow" alt="HuggingFace"></a>
+</p>
+
 <div align="center">
     <img src="img/main-method-with-fixer.png" alt="Method" style="width:85%;">
 </div> 
 
-# AccelOpt: Self-improving Agents for AI Accelerator Kernel Optimization
-
-[![Paper](https://img.shields.io/badge/arXiv-2511.15915-b31b1b.svg)](https://arxiv.org/pdf/2511.15915)
-[![Blog Post](https://img.shields.io/badge/Blog-accelopt.html-blue)](https://ppl.stanford.edu/accelopt.html)
-[![HuggingFace](https://img.shields.io/badge/🤗-NKIBench-yellow)](https://huggingface.co/datasets/Genghan/NKIBench)
-
-AccelOpt is a self-improving large language model (LLM) agentic system that autonomously optimizes
-kernels for emerging AI acclerators, eliminating the need for expert-provided hardware-specific optimization
-knowledge. AccelOpt explores the kernel optimization space through iterative generation, informed by an
-optimization memory that curates experiences and insights from previously encountered slow-fast kernel pairs.
-
-🚧 This repository is still under construction.
+**AccelOpt is a self-improving large language model (LLM) agentic system that autonomously optimizes kernels for emerging AI acclerators**. 
+AccelOpt explores the kernel optimization space through iterative generation, informed by an optimization memory that curates experiences and insights from previously encountered slow-fast kernel pairs.
 
 ## Setup
 ### AWS Trainium 
