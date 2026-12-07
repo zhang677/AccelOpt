@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/pdf/2511.15915"><img src="https://img.shields.io/badge/arXiv-2511.15915-b31b1b.svg" alt="Paper"></a>
-  <a href="https://ppl.stanford.edu/accelopt.html)"><img src="https://img.shields.io/badge/Blog-accelopt.html-blue" alt="Blog Post"></a>
+  <a href="https://ppl.stanford.edu/accelopt.html"><img src="https://img.shields.io/badge/Blog-accelopt.html-blue" alt="Blog Post"></a>
   <a href="https://huggingface.co/datasets/Genghan/NKIBench"><img src="https://img.shields.io/badge/🤗-NKIBench-yellow" alt="HuggingFace"></a>
 </p>
 
